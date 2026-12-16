@@ -2,13 +2,21 @@
 #include <string>
 using namespace std;
 
+void modify(int* ptr){
+    if(ptr == nullptr){
+        return;
+    }
+    *ptr = 100; //dereferencing operator
+}
 int main() {
-    int x = 10;
-    int* ptr = &x;
+    int num;
 
-    *ptr = 50;
+    cout << "Enter a number :";
+    cin >> num;
 
-    cout << "x = " << x << endl;
-    cout << "*ptr = " << *ptr << endl;
+    cout << "Before :" << num << '\n';
+    modify(&num);
+
+    cout << "After :" << num << '\n';
     return 0;
 }

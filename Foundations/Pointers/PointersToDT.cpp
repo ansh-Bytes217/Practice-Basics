@@ -2,21 +2,30 @@
 #include <string>
 using namespace std;
 
+void displayAdd(int* ip,float* fp,char* cp,double* dp){
+    cout << "Integer pointer :" << ip << endl;
+    cout << "Float pointer :" << fp << endl;
+    cout << "Character pointer :" << static_cast<void*>(cp) << endl;
+    cout << "Double pointer :" << dp << endl;
+
+}
 int main() {
-    int a = 19;
-    float b = 5.5f;
+    int a = 10;
+    float b = 20.5f;
     char c = 'A';
-    double d = 99.99;
+    double d = 30.78;
 
-    int* p1 = &a;
-    float* p2 = &b;
-    char* p3 = &c;
-    double* p4 = &d;
+    int* ip = &a;
+    float* fp = &b;
+    char* cp = &c;
+    double* dp = &d;
 
-    cout << *p1 << endl;
-    cout << *p2 << endl;
-    cout << *p3 << endl;
-    cout << *p4 << endl;
+    displayAdd(ip,fp,cp,dp);
 
+    cout << "\nvalues:\n";
+    cout << *ip << endl;
+    cout << *fp << endl;
+    cout << *cp << endl;
+    cout << *dp << endl;
     return 0;
 }

@@ -2,6 +2,14 @@
 #include <string>
 using namespace std;
 
+void traverse(int* ptr,int n){
+    for(int i = 0; i < n; i++){
+        cout << *(ptr + i) << endl;
+    }
+
+    cout << endl;
+}
+
 int main() {
     int arr[5] = {10, 20, 30, 40, 50};
     int* ptr = arr;
